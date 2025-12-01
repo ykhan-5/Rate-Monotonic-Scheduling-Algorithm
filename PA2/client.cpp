@@ -20,7 +20,7 @@
 // allows me to send multiple pieces of data in one go
 struct args
 {
-    std::string input;   // line of input
+    std::string input;   // line of input is this, and I am making a comment change.
     std::string *output; // were output will be stored
     int iteration;       // iteration of the thread
     std::string address; // the server address
